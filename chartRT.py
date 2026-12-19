@@ -1,12 +1,7 @@
 
 from dash import Dash, dcc, html, Input, Output
-import dash_bootstrap_components as dbc
-import plotly.express as px
 import plotly.graph_objects as go
-
 import pandas as pd
-import numpy as np
-import pandas_ta as ta
 import requests
 import datetime
 
@@ -48,7 +43,7 @@ app.layout = html.Div([
 		create_dropdown(['60', '300', '900', '1800', '3600', '86400'],'timeframe-select'),
 		create_dropdown(['20', '50', '100'], 'num-bars-select'),
 		], style = {"display":"flex", "margin":"auto", "width":"800px",
-			"justify-content":"space-around", "heigh":"30px"}
+			"justify-content":"space-around", "height":"30px"}
 	),
 
 	html.Div([
